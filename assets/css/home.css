@@ -542,3 +542,48 @@ body{
 .secondary-action:hover,.button-secondary:hover{border-color:#cbdafa;background:#f1f6ff}
 .site-footer{border-top-color:#e1e8f5;color:#77839c}
 @media(prefers-reduced-motion:reduce){*{scroll-behavior:auto!important}}
+
+
+/* GÓC VĂN HỌC — khung rộng và thoáng để hiển thị thơ nhiều dòng */
+.welcome-section {
+  grid-template-columns: minmax(0, .92fr) minmax(390px, 1.08fr);
+  gap: clamp(28px, 3.6vw, 58px);
+}
+.welcome-literature {
+  width: 100%;
+  min-height: 300px;
+  padding: clamp(28px, 3.2vw, 44px);
+  justify-content: flex-start;
+}
+.literature-quote {
+  width: 100%;
+  margin: 24px 0 18px;
+  font-family: 'Mali', 'Segoe UI', sans-serif;
+  font-size: clamp(1.18rem, 1.55vw, 1.55rem);
+  font-weight: 600;
+  line-height: 1.85;
+  letter-spacing: .01em;
+  white-space: normal;
+  overflow-wrap: anywhere;
+  text-wrap: pretty;
+}
+.literature-source {
+  margin-top: auto;
+  padding-top: 4px;
+  font-family: 'Mali', 'Segoe UI', sans-serif;
+  font-size: .88rem;
+  font-weight: 600;
+}
+.literature-next { margin-top: 16px; }
+@media (max-width: 900px) {
+  .welcome-section { grid-template-columns: minmax(0, 1fr); }
+  .welcome-literature { min-height: 260px; }
+}
+@media (max-width: 600px) {
+  .welcome-literature { min-height: 0; padding: 23px 20px; }
+  .literature-quote {
+    margin: 18px 0 15px;
+    font-size: clamp(1.08rem, 4.5vw, 1.28rem);
+    line-height: 1.8;
+  }
+}
