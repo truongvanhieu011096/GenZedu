@@ -758,3 +758,29 @@ body{
     padding-right: 12px !important;
   }
 }
+
+
+/* DESKTOP CARD FINISH — bo tròn đủ bốn góc nhưng vẫn giữ full-width */
+@media (min-width: 901px) {
+  .home-main > .welcome-section,
+  .home-main > .content-section,
+  .home-main > .member-profile-layout > .member-card-section,
+  .home-main > .member-profile-layout > .member-profile-panel {
+    border-radius: 26px !important;
+  }
+  .home-main > .member-profile-layout {
+    gap: clamp(18px, 1.6vw, 28px) !important;
+  }
+  .home-main > .welcome-section {
+    margin-left: 0 !important;
+    margin-right: 0 !important;
+  }
+  .home-main > .content-section {
+    margin-left: 0 !important;
+    margin-right: 0 !important;
+  }
+  .home-main > .member-profile-layout > .member-card-section,
+  .home-main > .member-profile-layout > .member-profile-panel {
+    overflow: hidden;
+  }
+}
