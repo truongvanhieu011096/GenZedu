@@ -1,0 +1,163 @@
+/* GenZ Edu — Modern Fairytale visual layer */
+:root{
+  --ink:#292b49;
+  --muted:#777991;
+  --blue:#7489d8;
+  --purple:#a28bc9;
+  --teal:#86b9b1;
+  --line:#eee9f2;
+  --surface:#fffefa;
+  --bg:#fbf9f5;
+}
+body{
+  background:
+    radial-gradient(ellipse at 12% 8%,rgba(213,221,249,.48),transparent 34%),
+    radial-gradient(ellipse at 88% 22%,rgba(239,222,236,.46),transparent 32%),
+    linear-gradient(180deg,#fcfbf8 0%,#f8f7fb 58%,#fbfaf7 100%);
+  color:var(--ink);
+}
+.ambient-one{background:radial-gradient(circle,rgba(190,176,226,.19),transparent 70%)}
+.ambient-two{background:radial-gradient(circle,rgba(174,211,204,.16),transparent 70%)}
+.site-header{max-width:1280px}
+.brand-mark{
+  background:linear-gradient(145deg,#7d91d8,#a68cc9 72%,#c9a9bd);
+  border-radius:15px;
+  box-shadow:0 8px 20px rgba(112,119,177,.2);
+}
+.brand-name b{color:#7b83bd}
+.main-nav{color:#77778e}
+.main-nav a:hover,.text-link:hover{color:#8878b7}
+.button{border-radius:999px;letter-spacing:.05px}
+.button-outline{background:rgba(255,254,250,.86);border-color:#e9e4ed;color:#4e506e}
+.button-primary{
+  background:linear-gradient(110deg,#8298dc,#a18bc9);
+  box-shadow:0 10px 24px rgba(133,137,196,.25);
+}
+.hero{min-height:570px;padding-top:58px}
+.eyebrow{color:#8d86a2;letter-spacing:1.8px}
+.eyebrow-dot{background:#b9a4ce;box-shadow:0 0 0 4px rgba(185,164,206,.16)}
+.hero h1{
+  font-family:"Cormorant Garamond",Georgia,serif;
+  font-size:clamp(54px,6vw,78px);
+  line-height:1.02;
+  letter-spacing:-1.8px;
+  font-weight:700;
+  color:#34334f;
+}
+.gradient-text{
+  background:linear-gradient(100deg,#788fcf 0%,#a28ac4 58%,#c59aab 100%);
+  -webkit-background-clip:text;background-clip:text;color:transparent;
+}
+.hero-description{color:#77788f;line-height:2.05}
+.hero-art{isolation:isolate}
+.hero-art:before{
+  content:"";position:absolute;width:390px;height:390px;border-radius:50%;
+  background:radial-gradient(circle,rgba(232,224,243,.62),rgba(240,239,249,.25) 55%,transparent 72%);
+  z-index:-1;
+}
+.art-orbit{border-color:rgba(171,164,204,.3)}
+.orbit-a{border-style:dashed}
+.orbit-b{border-color:rgba(211,185,195,.35)}
+.art-core{
+  background:linear-gradient(145deg,#fffefa,#f3eff8);
+  box-shadow:0 22px 65px rgba(111,111,157,.15),inset 0 0 0 1px rgba(255,255,255,.9);
+}
+.core-symbol{background:linear-gradient(145deg,#8298dc,#a38bc8);box-shadow:0 10px 24px rgba(129,139,198,.27)}
+.core-symbol span{color:#f5e5c6}
+.float-card{
+  background:rgba(255,254,251,.94);
+  border:1px solid rgba(232,226,238,.9);
+  border-radius:17px;
+  box-shadow:0 12px 30px rgba(80,78,112,.09);
+  backdrop-filter:blur(10px);
+}
+.float-icon{border-radius:12px}
+.icon-blue{background:#edf0fb;color:#7d91d4}
+.icon-purple{background:#f2edf8;color:#9b82c1}
+.icon-teal{background:#edf6f2;color:#75aaa0}
+.icon-orange{background:#fbf2e8;color:#c49a69}
+.spark{color:#c6a6b7}
+.spark-two{color:#9abdb3}
+.spark-three{color:#d1b47d}
+.section-wrap{max-width:1280px}
+.section-heading h2{
+  font-family:"Cormorant Garamond",Georgia,serif;
+  font-size:clamp(34px,4vw,43px);
+  letter-spacing:-.5px;
+  color:#383650;
+}
+.section-heading>p{color:#818197;line-height:2}
+.feature-grid{grid-template-columns:repeat(3,minmax(0,1fr));gap:17px}
+.feature-card{
+  min-height:238px;height:auto;
+  border-radius:19px;
+  padding:22px;
+  transition:transform .25s ease,box-shadow .25s ease,border-color .25s ease;
+  box-shadow:0 8px 24px rgba(70,67,100,.035);
+}
+.feature-card:hover{transform:translateY(-4px);box-shadow:0 15px 30px rgba(70,67,100,.09)}
+.feature-blue{background:linear-gradient(145deg,#f0f3fc,#fbfbfd);border-color:#e7eaf5}
+.feature-violet{background:linear-gradient(145deg,#f4eff9,#fdfbfd);border-color:#eee7f3}
+.feature-teal{background:linear-gradient(145deg,#eef7f3,#fcfdfb);border-color:#e5f0eb}
+.feature-amber{background:linear-gradient(145deg,#fbf4eb,#fffdfa);border-color:#f1e9dd}
+.feature-founder{background:linear-gradient(145deg,#f1eff8,#fcfbfd);border-color:#e9e4f0}
+.feature-icon{border:1px solid rgba(255,255,255,.9);box-shadow:0 4px 14px rgba(70,67,100,.06)}
+.feature-card h3{font-size:16px;color:#373750;margin-top:25px}
+.feature-card p{font-size:10.5px;line-height:1.9;color:#77788d;max-width:245px}
+.feature-card>a{color:#7b83bd;bottom:21px}
+.feature-violet .feature-card>a{color:#9b82c1}
+.feature-decoration{opacity:.075}
+.journey-panel{
+  background:
+    radial-gradient(circle at 82% 15%,rgba(255,255,255,.18),transparent 28%),
+    linear-gradient(115deg,#7489c9,#9685bd 60%,#b18fae);
+  border:1px solid rgba(255,255,255,.45);
+  border-radius:26px;
+  box-shadow:0 18px 45px rgba(121,119,165,.14);
+}
+.journey-panel h2{font-family:"Cormorant Garamond",Georgia,serif;font-size:39px;line-height:1.15;letter-spacing:0}
+.journey-panel h2 span{color:#f5e8d0}
+.journey-panel p{color:#f0edf8;line-height:2}
+.light-eyebrow{color:#f1eafa}
+.button-white{color:#6d76ad}
+.journey-ring{border-color:rgba(255,255,255,.28)}
+.journey-star{color:#f8edcf;text-shadow:0 0 45px rgba(255,247,221,.55)}
+.site-footer{border-color:#ebe6ef;color:#9290a3;flex-wrap:wrap;row-gap:12px}
+.footer-brand .brand-mark{background:linear-gradient(145deg,#7d91d8,#a68cc9)}
+.footer-credit{color:#9993a8}
+.modal-backdrop{background:rgba(48,46,70,.48);backdrop-filter:blur(9px)}
+.login-modal{
+  background:linear-gradient(155deg,#fffefa,#fbf8fd);
+  border:1px solid rgba(255,255,255,.8);
+  border-radius:25px;
+  box-shadow:0 25px 80px rgba(42,40,68,.22);
+}
+.modal-close{background:#f1eef5;color:#77718d}
+.login-modal h2{font-family:"Cormorant Garamond",Georgia,serif;font-size:33px;letter-spacing:0}
+.login-modal input{background:#fffefa;border-color:#e9e4ed}
+.login-modal input:focus{border-color:#a99acb;box-shadow:0 0 0 3px rgba(169,154,203,.13)}
+.password-wrap button{color:#8377ad}
+@media(max-width:900px){
+  .feature-grid{grid-template-columns:repeat(2,minmax(0,1fr))}
+  .hero-art:before{width:330px;height:330px}
+}
+@media(max-width:650px){
+  .hero{padding-top:48px}
+  .hero h1{font-size:58px;letter-spacing:-1px}
+  .hero-art{margin-top:4px}
+  .section-heading h2{font-size:36px}
+  .feature-grid{grid-template-columns:repeat(2,minmax(0,1fr))}
+  .feature-card{min-height:235px;height:auto;padding:16px}
+  .feature-card h3{font-size:14px;margin-top:21px}
+  .feature-card p{font-size:9.5px}
+  .feature-card>a{left:16px;bottom:17px}
+  .journey-panel h2{font-size:34px}
+}
+@media(max-width:420px){
+  .hero h1{font-size:51px}
+  .feature-grid{grid-template-columns:1fr}
+  .feature-card{min-height:205px}
+}
+@media(prefers-reduced-motion:reduce){
+  *,*::before,*::after{scroll-behavior:auto!important;transition:none!important;animation:none!important}
+}
