@@ -7,11 +7,11 @@
  * các thành phần có thể tái sử dụng ở cấp toàn hệ thống tại đây.
  */
 
-/* Dùng font hệ thống để tránh chặn lần hiển thị đầu bởi Google Fonts. */
+/* Kiểu chữ Mali: nét tròn, mềm mại và có cảm giác viết tay; hỗ trợ tiếng Việt. */
 
 :root {
   color-scheme: light;
-  --font-sans: 'Nunito', 'Segoe UI', Arial, sans-serif;
+  --font-sans: 'Mali', 'Segoe UI', sans-serif;
   --ink-950: #202044;
   --ink-800: #34345c;
   --ink-700: #4d4d70;
@@ -195,3 +195,25 @@ body {
 
 /* Tài khoản trên thanh điều hướng dùng chung cho mọi phân hệ. */
 .account-button{display:inline-flex;align-items:center;gap:0;padding:8px 13px;border:1px solid var(--line);border-radius:12px;background:#fff;color:var(--ink-800);cursor:pointer;font-weight:800}
+
+
+/* GENZ EDU — rounded handwritten typography + minimal line icons */
+:root {
+  --font-sans: 'Mali', 'Segoe UI', sans-serif;
+}
+html, body, button, input, textarea, select {
+  font-family: 'Mali', 'Segoe UI', sans-serif;
+}
+body { letter-spacing: 0; }
+h1, h2, h3, h4, p, a, label, button, input, textarea, select, small, strong, span {
+  font-family: inherit;
+}
+.icon-mark { display: inline-grid; place-items: center; }
+.icon-mark svg, .management-emblem svg {
+  display: block;
+  width: 1.25em;
+  height: 1.25em;
+}
+button, .button, .primary-action, .secondary-action, .nav-link {
+  font-weight: 700;
+}
