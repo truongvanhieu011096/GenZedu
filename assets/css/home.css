@@ -784,3 +784,36 @@ body{
     overflow: hidden;
   }
 }
+
+
+/* BALANCED FULL-WIDTH CARDS — lề ngoài nhỏ, mọi khung đều bo bốn góc */
+@media (min-width: 901px) {
+  .home-main {
+    padding: 22px clamp(12px, 1.35vw, 24px) 56px !important;
+  }
+  .home-main > .welcome-section,
+  .home-main > .content-section,
+  .home-main > .member-profile-layout > .member-card-section,
+  .home-main > .member-profile-layout > .member-profile-panel {
+    border-radius: clamp(20px, 1.65vw, 28px) !important;
+  }
+  .home-main > .welcome-section,
+  .home-main > .content-section {
+    width: 100% !important;
+    margin-left: 0 !important;
+    margin-right: 0 !important;
+  }
+  .home-main > .content-section {
+    margin-top: clamp(24px, 2.5vw, 38px);
+  }
+  .home-main > .member-profile-layout {
+    width: 100% !important;
+    margin-top: clamp(24px, 2.5vw, 38px);
+    gap: clamp(16px, 1.5vw, 24px) !important;
+  }
+  .home-main > .member-profile-layout > .member-card-section,
+  .home-main > .member-profile-layout > .member-profile-panel {
+    min-width: 0;
+    overflow: hidden;
+  }
+}
