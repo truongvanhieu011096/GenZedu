@@ -457,3 +457,88 @@
 @media(max-width:900px){.home-main{width:calc(100% - 36px)}.welcome-section{grid-template-columns:minmax(0,1fr);gap:22px}.welcome-literature{min-height:0}.welcome-art{display:none}}
 @media(max-width:600px){.home-main{width:calc(100% - 24px);margin-top:18px}.welcome-section{min-height:0;padding:27px 22px;border-radius:24px}.welcome-copy h1{font-size:2rem}.welcome-literature{padding:20px;border-radius:19px}.news-section,.featured-section{padding:20px 16px;border-radius:22px}.section-heading{align-items:flex-start}.news-symbol{width:44px;height:44px;flex-basis:44px}.member-profile-layout>.member-card-section,.member-profile-panel{padding:20px 17px;border-radius:22px}.text-link{padding:8px 10px;font-size:.76rem}}
 @media(prefers-reduced-motion:reduce){.member-bank-card,.text-link{transition:none}}
+
+
+/* GENZ EDU — refined color system: ocean blue, violet and warm amber */
+:root{
+  --brand:#4267d5;
+  --brand-dark:#304fb5;
+  --brand-light:#eaf0ff;
+  --cyan:#22b8c8;
+  --mint:#28b99a;
+  --coral:#f27f91;
+  --amber:#f2b84b;
+}
+body{
+  background:
+    radial-gradient(ellipse at 5% 7%,rgba(80,153,235,.13),transparent 29%),
+    radial-gradient(ellipse at 95% 14%,rgba(131,112,230,.12),transparent 30%),
+    radial-gradient(ellipse at 78% 92%,rgba(40,184,200,.09),transparent 28%),
+    linear-gradient(135deg,#f7faff 0%,#f4f7ff 48%,#fbf8ff 100%);
+}
+.site-header{
+  border-bottom-color:rgba(218,227,246,.9);
+  background:rgba(250,252,255,.92);
+  box-shadow:0 5px 24px rgba(49,75,132,.045);
+}
+.brand-name strong{color:#4267d5}
+.nav-link:hover{background:#edf4ff;color:#3156bc}
+.nav-link.active{background:linear-gradient(120deg,#eaf1ff,#f0edff);color:#3558bd}
+.nav-link.active:after{background:linear-gradient(90deg,#29b7c8,#6d68e8)}
+.login-link{
+  background:linear-gradient(115deg,#426bd9 0%,#6264df 58%,#8068df 100%);
+  box-shadow:0 8px 20px rgba(73,99,207,.23)
+}
+.login-link:hover{background:linear-gradient(115deg,#365bc5,#6254c8)}
+.welcome-section{
+  background:
+    radial-gradient(circle at 10% 16%,rgba(255,255,255,.30),transparent 24%),
+    radial-gradient(circle at 88% 90%,rgba(255,210,133,.24),transparent 25%),
+    linear-gradient(112deg,#2867c8 0%,#397fd6 34%,#557fe0 64%,#766bd8 100%);
+  box-shadow:0 22px 58px rgba(55,100,190,.23)
+}
+.welcome-section:before{border-color:rgba(255,255,255,.23)}
+.welcome-section:after{border-color:rgba(255,255,255,.20)}
+#welcome-user-name{color:#ffe8a6}
+.welcome-literature{
+  border-color:rgba(255,255,255,.38);
+  background:linear-gradient(145deg,rgba(255,255,255,.22),rgba(255,255,255,.09));
+}
+.literature-mark{background:rgba(255,220,145,.22);color:#ffe4a1}
+.literature-next{color:#fff0c8}
+.section-kicker{color:#5270ce}
+.news-section{
+  background:linear-gradient(125deg,#fff 0%,#f1f8ff 58%,#f7f3ff 100%);
+  border-color:#fff;
+  box-shadow:0 16px 46px rgba(57,91,157,.085)
+}
+.news-section:before{background:linear-gradient(90deg,#25b7c7,#4d82dc,#866ce0)}
+.news-symbol{border-color:#dce8ff;background:linear-gradient(135deg,#e8f8ff,#efedff);color:#4d70cf}
+.empty-state{border-color:#d7e2f2;background:rgba(255,255,255,.84)}
+.empty-icon{background:linear-gradient(135deg,#e5f7fb,#eeedff);color:#4b70cf}
+.featured-section{
+  background:linear-gradient(135deg,#fff 0%,#f4f6ff 60%,#f1fbfc 100%);
+  border-color:#fff;
+  box-shadow:0 14px 42px rgba(59,84,151,.07)
+}
+.featured-empty{background:linear-gradient(135deg,#fff,#f1f5ff 58%,#eefafa)}
+.text-link{border-color:#dce5fb;background:#fff;color:#4266c8}
+.text-link:hover{box-shadow:0 8px 20px rgba(65,104,205,.14)}
+.member-profile-layout>.member-card-section,.member-profile-panel{
+  border-color:#fff;
+  background:linear-gradient(145deg,#fff 0%,#f2f6ff 58%,#f0fbfc 100%);
+  box-shadow:0 18px 48px rgba(54,84,150,.09)
+}
+.member-profile-layout>.member-card-section:before{border-color:rgba(67,111,206,.15)}
+.member-profile-row{border-bottom-color:rgba(79,112,176,.14)}
+.profile-status-pill{border-color:#dbe5ff;background:#edf3ff;color:#4567bd}
+.member-profile-hint,.member-profile-form-note{color:#71809c}
+.birthday-greeting{border-color:#f4d68c;background:linear-gradient(110deg,#fff7dc,#fff0ed);color:#875d22}
+.primary-action,.button-primary{
+  background:linear-gradient(120deg,#426bd9,#6264dc 65%,#7867d9);
+  box-shadow:0 8px 18px rgba(67,100,205,.2)
+}
+.primary-action:hover,.button-primary:hover{background:linear-gradient(120deg,#355bc7,#5556cb)}
+.secondary-action:hover,.button-secondary:hover{border-color:#cbdafa;background:#f1f6ff}
+.site-footer{border-top-color:#e1e8f5;color:#77839c}
+@media(prefers-reduced-motion:reduce){*{scroll-behavior:auto!important}}
