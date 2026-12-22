@@ -587,3 +587,36 @@ body{
     line-height: 1.8;
   }
 }
+
+
+/* KHÔNG GIAN TRANG CHỦ — mở rộng nội dung trên màn hình lớn */
+@media (min-width: 901px) {
+  .home-main {
+    width: min(1480px, calc(100% - 72px));
+  }
+  .header-inner {
+    width: min(1480px, calc(100% - 72px));
+  }
+  .welcome-section {
+    grid-template-columns: minmax(0, .88fr) minmax(0, 1.12fr);
+    gap: clamp(34px, 4vw, 68px);
+    padding-inline: clamp(42px, 4vw, 64px);
+  }
+  .welcome-copy {
+    max-width: 780px;
+  }
+  .welcome-literature {
+    min-width: 0;
+    min-height: 330px;
+  }
+  .content-section,
+  .member-profile-layout {
+    width: 100%;
+  }
+}
+@media (min-width: 1500px) {
+  .home-main,
+  .header-inner {
+    width: min(1520px, calc(100% - 96px));
+  }
+}
