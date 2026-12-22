@@ -647,3 +647,49 @@ body{
     max-width: none;
   }
 }
+
+
+/* EDGE-TO-EDGE DESKTOP — bỏ khoảng lề hai bên của khung trang chủ */
+@media (min-width: 901px) {
+  .home-main {
+    width: 100%;
+    max-width: none;
+    margin: 0;
+    padding: 28px 0 72px;
+  }
+  .header-inner {
+    width: 100%;
+    max-width: none;
+    padding-inline: 22px;
+  }
+  .home-main > .welcome-section,
+  .home-main > .content-section,
+  .home-main > .member-profile-layout {
+    width: 100%;
+    max-width: none;
+    margin-left: 0;
+    margin-right: 0;
+  }
+  .welcome-section,
+  .news-section,
+  .featured-section,
+  .member-profile-layout > .member-card-section,
+  .member-profile-panel {
+    border-radius: 0;
+  }
+  .welcome-section {
+    padding-inline: clamp(30px, 4vw, 72px);
+  }
+  .news-section,
+  .featured-section,
+  .member-profile-layout > .member-card-section,
+  .member-profile-panel {
+    padding-left: clamp(28px, 4vw, 72px);
+    padding-right: clamp(28px, 4vw, 72px);
+  }
+  .site-footer {
+    width: 100%;
+    max-width: none;
+    padding-inline: 22px;
+  }
+}
