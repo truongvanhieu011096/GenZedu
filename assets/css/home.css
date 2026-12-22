@@ -693,3 +693,68 @@ body{
     padding-inline: 22px;
   }
 }
+
+
+/* FINAL DESKTOP WIDTH FIX — triệt tiêu mọi container/gutter còn sót lại */
+@media (min-width: 901px) {
+  html, body {
+    width: 100%;
+    max-width: 100%;
+    overflow-x: clip;
+  }
+  .site-header,
+  .home-main,
+  .site-footer {
+    width: 100% !important;
+    max-width: none !important;
+    margin-left: 0 !important;
+    margin-right: 0 !important;
+  }
+  .header-inner {
+    width: 100% !important;
+    max-width: none !important;
+    margin: 0 !important;
+    padding-left: 12px !important;
+    padding-right: 12px !important;
+  }
+  .home-main {
+    padding: 24px 0 64px !important;
+  }
+  .home-main > .welcome-section,
+  .home-main > .content-section,
+  .home-main > .member-profile-layout {
+    display: grid;
+    width: 100% !important;
+    max-width: none !important;
+    margin-left: 0 !important;
+    margin-right: 0 !important;
+  }
+  .home-main > .welcome-section {
+    border-radius: 0 !important;
+    padding-left: clamp(24px, 2.2vw, 40px) !important;
+    padding-right: clamp(24px, 2.2vw, 40px) !important;
+  }
+  .home-main > .content-section,
+  .home-main > .member-profile-layout > .member-card-section,
+  .home-main > .member-profile-layout > .member-profile-panel {
+    border-radius: 0 !important;
+  }
+  .home-main > .content-section {
+    padding-left: clamp(22px, 2.2vw, 40px) !important;
+    padding-right: clamp(22px, 2.2vw, 40px) !important;
+  }
+  .home-main > .member-profile-layout {
+    grid-template-columns: minmax(0, 1fr) minmax(0, 1fr);
+    gap: 0 !important;
+  }
+  .home-main > .member-profile-layout > .member-card-section,
+  .home-main > .member-profile-layout > .member-profile-panel {
+    min-width: 0;
+    padding-left: clamp(22px, 2.2vw, 40px) !important;
+    padding-right: clamp(22px, 2.2vw, 40px) !important;
+  }
+  .site-footer {
+    padding-left: 12px !important;
+    padding-right: 12px !important;
+  }
+}
