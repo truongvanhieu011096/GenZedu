@@ -166,3 +166,46 @@ body{
 .brand-logo{display:block;width:44px;height:44px;object-fit:contain;flex:0 0 auto;border-radius:12px}
 .footer-brand .brand-logo{width:40px;height:40px}
 .login-brand .brand-logo{width:54px;height:54px;margin:0 auto 8px}
+
+
+/* ============================================================
+   GENZ EDU — ICON SYSTEM: MONOCHROME BLUE
+   Đồng bộ biểu tượng trên các phân hệ: một màu xanh dương,
+   nét rõ, nền xanh rất nhạt; không dùng màu tím/xanh lá/cam.
+   ============================================================ */
+:root {
+  --icon-color: #2878cf;
+  --icon-surface: #edf5ff;
+  --icon-border: #dceaff;
+}
+.icon-mark,
+.icon-mark svg,
+.icon-blue, .icon-purple, .icon-teal, .icon-orange,
+.feature-icon, .float-icon, .news-symbol, .empty-icon,
+.literature-mark, .management-emblem, .core-symbol,
+.journey-star, .spark {
+  color: var(--icon-color) !important;
+}
+.icon-mark svg,
+.icon-mark svg *,
+.feature-icon svg, .feature-icon svg *,
+.float-icon svg, .float-icon svg *,
+.news-symbol svg, .news-symbol svg *,
+.empty-icon svg, .empty-icon svg *,
+.literature-mark svg, .literature-mark svg *,
+.management-emblem svg, .management-emblem svg *,
+.core-symbol svg, .core-symbol svg *,
+.journey-star svg, .journey-star svg * {
+  stroke: currentColor !important;
+}
+.icon-blue, .icon-purple, .icon-teal, .icon-orange,
+.feature-icon, .float-icon, .news-symbol, .empty-icon {
+  background: var(--icon-surface) !important;
+  border-color: var(--icon-border) !important;
+  box-shadow: none !important;
+}
+.management-emblem, .core-symbol {
+  background: var(--icon-surface) !important;
+  border-color: var(--icon-border) !important;
+  box-shadow: none !important;
+}
